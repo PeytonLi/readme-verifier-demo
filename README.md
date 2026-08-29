@@ -7,15 +7,9 @@ A tiny repository with a deliberately broken README, used to demo the
 
 - Node.js 18 or newer
 
-## Install
+## Check your setup
 
 ```sh
 node --version
-definitely-not-a-real-cli --version
-```
-
-## Run
-
-```sh
-definitely-not-a-real-cli start
+npm --versoin
 ```
