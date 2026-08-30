@@ -7,5 +7,5 @@ A tiny repository with a deliberately broken README, used to demo the
 
 ```sh
 ls
-ls --versoin
+ls --version
 ```
